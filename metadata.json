@@ -1,0 +1,6 @@
+{
+  "name": "Selah Bible",
+  "description": "A serene Bible reading app with verse highlighting, notes, prayers, sermons, reading streaks, and daily reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
